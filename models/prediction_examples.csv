@@ -1,0 +1,6 @@
+age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,actual_subscription,predicted_subscription,yes_probability
+59,management,married,primary,no,1727,no,no,telephone,25,may,500,4,358,2,failure,yes,yes,0.7995654848881034
+40,technician,married,secondary,no,109,no,no,unknown,20,jun,402,22,-1,0,unknown,no,yes,0.8846792035398231
+44,management,married,secondary,no,438,yes,no,telephone,8,may,37,3,303,1,failure,no,no,0.0
+29,services,married,primary,no,-102,no,no,unknown,4,jul,134,1,-1,0,unknown,no,no,0.0
+53,management,married,tertiary,no,146,no,no,unknown,30,may,150,1,-1,0,unknown,no,no,0.0
